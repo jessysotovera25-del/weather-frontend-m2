@@ -30,4 +30,4 @@ Proyecto frontend de una aplicación de clima desarrollado con HTML5, Bootstrap 
 
 ## Repositorio
 
-Aquí debes pegar el enlace de tu repositorio de GitHub cuando lo crees.
+https://github.com/jessysotovera25-del/weather-frontend-m2
